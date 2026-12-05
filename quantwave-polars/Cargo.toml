@@ -1,0 +1,28 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "quantwave-polars"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../README.md"
+documentation = "https://docs.rs/quantwave-polars"
+categories.workspace = true
+keywords.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+quantwave-core = { workspace = true }
+quantwave-backtest = { workspace = true }
+polars = { workspace = true }
+serde = { workspace = true }
+
+thiserror = { workspace = true }
+
+[dev-dependencies]
+approx = { workspace = true }

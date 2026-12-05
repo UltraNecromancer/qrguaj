@@ -1,0 +1,24 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "quantwave-wasm"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Mayank Lavania"]
+repository = "https://github.com/lavs9/quantwave"
+keywords = ["trading", "technical-analysis", "polars", "finance"]
+description = "wasm-bindgen bindings exposing quantwave-core streaming indicators to JS/WASM."
+publish = false
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+quantwave-core = { workspace = true }
+wasm-bindgen = "0.2"
+
+[dev-dependencies]
+wasm-bindgen-test = "0.3"

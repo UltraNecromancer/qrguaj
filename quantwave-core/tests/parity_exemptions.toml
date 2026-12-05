@@ -1,0 +1,14 @@
+# Reviewed gaps in per-indicator parity / gold coverage (quantwave-ruh0.1).
+# Every entry MUST have a non-empty reason (>=10 chars). CI rejects invalid schema.
+
+[[exemption]]
+slug = "gaussian_hmm"
+reason = "Regime HMM parity covered by quantwave-core/tests/hmm_gaussian_parity.rs (batch decode vs streaming filter), not slug-named proptest."
+
+[[exemption]]
+slug = "lambda_hmm"
+reason = "Lambda-emission HMM validated in quantwave-core/tests/hmm_lambda_gold.rs; EM parity differs from classic indicator proptest pattern."
+
+[[exemption]]
+slug = "hmm_forecast"
+reason = "Forecast/decode stats validated in quantwave-core/tests/hmm_forecast_gold.rs; batch path is offline analytics, not bar-by-bar Next parity."
